@@ -1,6 +1,6 @@
 {
-  "extractionDate": "2026-12-01",
-  "generatedAt": "2026-12-02T08:00:09.823Z",
+  "extractionDate": "2026-12-02",
+  "generatedAt": "2026-12-03T08:11:30.694Z",
   "totale": 160,
   "distributori": [
     {
@@ -12,39 +12,39 @@
       "comune": "ARMENO",
       "lat": 45.821497791668016,
       "lng": 8.439220546605485,
-      "benzina_self": 1.979,
-      "benzina_servito": 1.979,
+      "benzina_self": 1.939,
+      "benzina_servito": 1.939,
       "gasolio_self": 2.239,
       "gasolio_servito": 2.239,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "24/11/2026 18:04:16",
+      "aggiornato": "01/12/2026 17:00:16",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.979,
+          "prezzo": 1.939,
           "isSelf": false,
-          "dtComu": "24/11/2026 18:04:16"
+          "dtComu": "01/12/2026 17:00:16"
         },
         {
           "carburante": "Benzina",
-          "prezzo": 1.979,
+          "prezzo": 1.939,
           "isSelf": true,
-          "dtComu": "24/11/2026 18:04:16"
+          "dtComu": "01/12/2026 17:00:16"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.239,
           "isSelf": false,
-          "dtComu": "24/11/2026 18:04:16"
+          "dtComu": "01/12/2026 17:00:16"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.239,
           "isSelf": true,
-          "dtComu": "24/11/2026 18:04:16"
+          "dtComu": "01/12/2026 17:00:16"
         }
       ]
     },
@@ -57,27 +57,27 @@
       "comune": "ARONA",
       "lat": 45.75060701542171,
       "lng": 8.563799858093262,
-      "benzina_self": 1.89,
+      "benzina_self": 1.87,
       "benzina_servito": null,
-      "gasolio_self": 2.16,
+      "gasolio_self": 2.15,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 08:34:46",
+      "aggiornato": "01/12/2026 08:25:21",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.89,
+          "prezzo": 1.87,
           "isSelf": true,
-          "dtComu": "30/11/2026 08:34:46"
+          "dtComu": "01/12/2026 08:25:21"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.16,
+          "prezzo": 2.15,
           "isSelf": true,
-          "dtComu": "30/11/2026 08:34:46"
+          "dtComu": "01/12/2026 08:25:21"
         }
       ]
     },
@@ -92,7 +92,7 @@
       "lng": 8.550458550453186,
       "benzina_self": 1.899,
       "benzina_servito": null,
-      "gasolio_self": 2.079,
+      "gasolio_self": 2.069,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": null,
@@ -108,9 +108,9 @@
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.079,
+          "prezzo": 2.069,
           "isSelf": true,
-          "dtComu": "30/11/2026 12:27:54"
+          "dtComu": "01/12/2026 12:29:11"
         }
       ]
     },
@@ -170,8 +170,8 @@
       "lng": 8.638161,
       "benzina_self": 1.879,
       "benzina_servito": 1.979,
-      "gasolio_self": 2.159,
-      "gasolio_servito": 2.259,
+      "gasolio_self": 2.149,
+      "gasolio_servito": 2.249,
       "gpl_self": null,
       "gpl_servito": 0.799,
       "metano_self": null,
@@ -192,15 +192,15 @@
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.259,
+          "prezzo": 2.249,
           "isSelf": false,
-          "dtComu": "30/11/2026 12:27:57"
+          "dtComu": "01/12/2026 12:30:46"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.159,
+          "prezzo": 2.149,
           "isSelf": true,
-          "dtComu": "30/11/2026 12:27:57"
+          "dtComu": "01/12/2026 12:30:46"
         },
         {
           "carburante": "GPL",
@@ -210,15 +210,15 @@
         },
         {
           "carburante": "HVO",
-          "prezzo": 2.229,
+          "prezzo": 2.219,
           "isSelf": false,
-          "dtComu": "30/11/2026 12:27:57"
+          "dtComu": "01/12/2026 12:30:47"
         },
         {
           "carburante": "HVO",
-          "prezzo": 2.129,
+          "prezzo": 2.119,
           "isSelf": true,
-          "dtComu": "30/11/2026 12:27:57"
+          "dtComu": "01/12/2026 12:30:46"
         }
       ]
     },
@@ -290,19 +290,19 @@
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 01:05:05",
+      "aggiornato": "02/12/2026 01:07:05",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 1.879,
           "isSelf": true,
-          "dtComu": "30/11/2026 01:05:05"
+          "dtComu": "02/12/2026 01:07:05"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.159,
           "isSelf": true,
-          "dtComu": "30/11/2026 01:05:05"
+          "dtComu": "02/12/2026 01:07:05"
         }
       ]
     },
@@ -355,39 +355,39 @@
       "comune": "BIANDRATE",
       "lat": 45.456734760432774,
       "lng": 8.46359521150589,
-      "benzina_self": 1.929,
-      "benzina_servito": 2.129,
+      "benzina_self": 1.909,
+      "benzina_servito": 2.109,
       "gasolio_self": 2.199,
       "gasolio_servito": 2.399,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 09:46:34",
+      "aggiornato": "01/12/2026 16:00:00",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 2.129,
+          "prezzo": 2.109,
           "isSelf": false,
-          "dtComu": "30/11/2026 09:46:34"
+          "dtComu": "01/12/2026 16:00:00"
         },
         {
           "carburante": "Benzina",
-          "prezzo": 1.929,
+          "prezzo": 1.909,
           "isSelf": true,
-          "dtComu": "30/11/2026 09:46:34"
+          "dtComu": "01/12/2026 16:00:00"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.399,
           "isSelf": false,
-          "dtComu": "30/11/2026 09:46:34"
+          "dtComu": "01/12/2026 16:00:00"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.199,
           "isSelf": true,
-          "dtComu": "30/11/2026 09:46:34"
+          "dtComu": "01/12/2026 16:00:00"
         }
       ]
     },
@@ -402,37 +402,37 @@
       "lng": 8.435487747192377,
       "benzina_self": 1.906,
       "benzina_servito": 2.006,
-      "gasolio_self": 2.206,
-      "gasolio_servito": 2.306,
+      "gasolio_self": 2.195,
+      "gasolio_servito": 2.295,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 17:57:40",
+      "aggiornato": "01/12/2026 17:15:15",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 2.006,
           "isSelf": false,
-          "dtComu": "30/11/2026 17:57:40"
+          "dtComu": "01/12/2026 17:15:15"
         },
         {
           "carburante": "Benzina",
           "prezzo": 1.906,
           "isSelf": true,
-          "dtComu": "30/11/2026 17:57:40"
+          "dtComu": "01/12/2026 17:15:15"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.306,
+          "prezzo": 2.295,
           "isSelf": false,
-          "dtComu": "30/11/2026 17:57:40"
+          "dtComu": "01/12/2026 17:15:15"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.206,
+          "prezzo": 2.195,
           "isSelf": true,
-          "dtComu": "30/11/2026 17:57:40"
+          "dtComu": "01/12/2026 17:15:15"
         }
       ]
     },
@@ -453,19 +453,19 @@
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "28/11/2026 08:46:49",
+      "aggiornato": "01/12/2026 15:30:32",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 1.959,
           "isSelf": false,
-          "dtComu": "28/11/2026 08:46:49"
+          "dtComu": "01/12/2026 15:30:32"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.199,
           "isSelf": false,
-          "dtComu": "28/11/2026 08:46:49"
+          "dtComu": "01/12/2026 15:30:32"
         }
       ]
     },
@@ -580,7 +580,7 @@
       "comune": "BORGOMANERO",
       "lat": 45.70851394765081,
       "lng": 8.470500750036923,
-      "benzina_self": 1.899,
+      "benzina_self": 1.879,
       "benzina_servito": null,
       "gasolio_self": 2.179,
       "gasolio_servito": null,
@@ -588,25 +588,25 @@
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "01/12/2026 06:12:50",
+      "aggiornato": "02/12/2026 06:12:40",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.899,
+          "prezzo": 1.879,
           "isSelf": true,
-          "dtComu": "01/12/2026 06:12:50"
+          "dtComu": "02/12/2026 06:12:40"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "01/12/2026 06:12:50"
+          "dtComu": "02/12/2026 06:12:40"
         },
         {
           "carburante": "Supreme Diesel",
           "prezzo": 2.279,
           "isSelf": true,
-          "dtComu": "01/12/2026 06:12:50"
+          "dtComu": "02/12/2026 06:12:40"
         }
       ]
     },
@@ -627,19 +627,19 @@
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "29/11/2026 13:33:05",
+      "aggiornato": "01/12/2026 13:37:04",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 1.899,
           "isSelf": true,
-          "dtComu": "29/11/2026 13:33:05"
+          "dtComu": "01/12/2026 13:37:04"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "29/11/2026 13:33:05"
+          "dtComu": "01/12/2026 13:37:04"
         }
       ]
     },
@@ -685,27 +685,27 @@
       "comune": "BORGOMANERO",
       "lat": 45.692636378971585,
       "lng": 8.463558895700846,
-      "benzina_self": 1.919,
+      "benzina_self": 1.899,
       "benzina_servito": null,
-      "gasolio_self": 2.199,
+      "gasolio_self": 2.179,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "26/11/2026 07:47:20",
+      "aggiornato": "01/12/2026 08:12:31",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.919,
+          "prezzo": 1.899,
           "isSelf": true,
-          "dtComu": "26/11/2026 07:47:20"
+          "dtComu": "01/12/2026 08:12:31"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.199,
+          "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "26/11/2026 07:47:21"
+          "dtComu": "01/12/2026 08:12:31"
         }
       ]
     },
@@ -751,27 +751,27 @@
       "comune": "BORGOMANERO",
       "lat": 45.702662535881196,
       "lng": 8.446847872352578,
-      "benzina_self": 1.919,
+      "benzina_self": 1.899,
       "benzina_servito": null,
-      "gasolio_self": 2.199,
+      "gasolio_self": 2.179,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "26/11/2026 07:47:24",
+      "aggiornato": "01/12/2026 08:12:33",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.919,
+          "prezzo": 1.899,
           "isSelf": true,
-          "dtComu": "26/11/2026 07:47:24"
+          "dtComu": "01/12/2026 08:12:33"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.199,
+          "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "26/11/2026 07:47:24"
+          "dtComu": "01/12/2026 08:12:33"
         }
       ]
     },
@@ -810,13 +810,13 @@
           "carburante": "Gasolio",
           "prezzo": 2.389,
           "isSelf": false,
-          "dtComu": "28/11/2026 08:50:58"
+          "dtComu": "01/12/2026 22:03:22"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "28/11/2026 08:50:58"
+          "dtComu": "01/12/2026 22:03:22"
         },
         {
           "carburante": "GPL",
@@ -828,13 +828,13 @@
           "carburante": "Supreme Diesel",
           "prezzo": 2.589,
           "isSelf": false,
-          "dtComu": "28/11/2026 08:50:58"
+          "dtComu": "01/12/2026 22:03:22"
         },
         {
           "carburante": "Supreme Diesel",
           "prezzo": 2.379,
           "isSelf": true,
-          "dtComu": "28/11/2026 08:50:58"
+          "dtComu": "01/12/2026 22:03:22"
         }
       ]
     },
@@ -874,7 +874,7 @@
       "comune": "BORGOMANERO",
       "lat": 45.681836945658766,
       "lng": 8.456677794456482,
-      "benzina_self": 1.899,
+      "benzina_self": 1.879,
       "benzina_servito": null,
       "gasolio_self": 2.179,
       "gasolio_servito": null,
@@ -882,25 +882,25 @@
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "29/11/2026 22:01:08",
+      "aggiornato": "01/12/2026 08:40:47",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.899,
+          "prezzo": 1.879,
           "isSelf": true,
-          "dtComu": "29/11/2026 22:01:08"
+          "dtComu": "01/12/2026 08:40:47"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "28/11/2026 08:40:45"
+          "dtComu": "01/12/2026 22:01:30"
         },
         {
           "carburante": "DieselMax",
           "prezzo": 2.249,
           "isSelf": true,
-          "dtComu": "28/11/2026 08:40:45"
+          "dtComu": "01/12/2026 22:01:30"
         }
       ]
     },
@@ -913,27 +913,27 @@
       "comune": "BORGOMANERO",
       "lat": 45.71430939769307,
       "lng": 8.452392965555191,
-      "benzina_self": 1.899,
+      "benzina_self": 1.879,
       "benzina_servito": null,
-      "gasolio_self": 2.179,
+      "gasolio_self": 2.159,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": 0.859,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "29/11/2026 22:01:28",
+      "aggiornato": "01/12/2026 08:20:52",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.899,
+          "prezzo": 1.879,
           "isSelf": true,
-          "dtComu": "29/11/2026 22:01:28"
+          "dtComu": "01/12/2026 08:20:52"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.179,
+          "prezzo": 2.159,
           "isSelf": true,
-          "dtComu": "29/11/2026 22:01:28"
+          "dtComu": "01/12/2026 08:20:52"
         },
         {
           "carburante": "GPL",
@@ -943,9 +943,9 @@
         },
         {
           "carburante": "DieselMax",
-          "prezzo": 2.249,
+          "prezzo": 2.229,
           "isSelf": true,
-          "dtComu": "29/11/2026 22:01:28"
+          "dtComu": "01/12/2026 08:20:52"
         }
       ]
     },
@@ -1035,7 +1035,7 @@
           "carburante": "GPL",
           "prezzo": 0.824,
           "isSelf": false,
-          "dtComu": "30/11/2026 07:42:02"
+          "dtComu": "02/12/2026 07:46:09"
         },
         {
           "carburante": "Blue Super",
@@ -1202,19 +1202,19 @@
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "26/11/2026 19:31:01",
+      "aggiornato": "01/12/2026 12:01:30",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 1.917,
           "isSelf": true,
-          "dtComu": "26/11/2026 19:31:01"
+          "dtComu": "01/12/2026 12:01:30"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.177,
           "isSelf": true,
-          "dtComu": "26/11/2026 19:31:01"
+          "dtComu": "01/12/2026 12:01:30"
         }
       ]
     },
@@ -1227,27 +1227,27 @@
       "comune": "CASTELLETTO SOPRA TICINO",
       "lat": 45.71927036325096,
       "lng": 8.608878411045112,
-      "benzina_self": 1.899,
+      "benzina_self": 1.889,
       "benzina_servito": null,
-      "gasolio_self": 2.16,
+      "gasolio_self": 2.159,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 19:09:06",
+      "aggiornato": "01/12/2026 19:08:04",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.899,
+          "prezzo": 1.889,
           "isSelf": true,
-          "dtComu": "30/11/2026 19:09:06"
+          "dtComu": "01/12/2026 19:08:04"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.16,
+          "prezzo": 2.159,
           "isSelf": true,
-          "dtComu": "30/11/2026 19:09:06"
+          "dtComu": "01/12/2026 19:08:04"
         }
       ]
     },
@@ -1293,39 +1293,39 @@
       "comune": "CASTELLETTO SOPRA TICINO",
       "lat": 45.71983399947224,
       "lng": 8.618449796627047,
-      "benzina_self": 1.897,
-      "benzina_servito": 1.897,
-      "gasolio_self": 2.164,
-      "gasolio_servito": 2.164,
+      "benzina_self": 1.878,
+      "benzina_servito": 1.878,
+      "gasolio_self": 2.158,
+      "gasolio_servito": 2.158,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "29/11/2026 21:46:27",
+      "aggiornato": "01/12/2026 09:49:13",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.897,
+          "prezzo": 1.878,
           "isSelf": false,
-          "dtComu": "29/11/2026 21:46:27"
+          "dtComu": "01/12/2026 09:49:13"
         },
         {
           "carburante": "Benzina",
-          "prezzo": 1.897,
+          "prezzo": 1.878,
           "isSelf": true,
-          "dtComu": "30/11/2026 19:25:27"
+          "dtComu": "01/12/2026 09:49:13"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.164,
+          "prezzo": 2.158,
           "isSelf": false,
-          "dtComu": "30/11/2026 07:08:13"
+          "dtComu": "01/12/2026 09:49:13"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.164,
+          "prezzo": 2.158,
           "isSelf": true,
-          "dtComu": "29/11/2026 21:46:27"
+          "dtComu": "01/12/2026 09:49:13"
         },
         {
           "carburante": "HVO",
@@ -1350,51 +1350,51 @@
       "comune": "CASTELLETTO SOPRA TICINO",
       "lat": 45.71933996237126,
       "lng": 8.637193936176345,
-      "benzina_self": 1.899,
-      "benzina_servito": 1.899,
+      "benzina_self": 1.889,
+      "benzina_servito": 1.889,
       "gasolio_self": 2.169,
       "gasolio_servito": 2.169,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 09:37:20",
+      "aggiornato": "01/12/2026 10:38:41",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.899,
+          "prezzo": 1.889,
           "isSelf": false,
-          "dtComu": "30/11/2026 09:37:20"
+          "dtComu": "01/12/2026 10:38:41"
         },
         {
           "carburante": "Benzina",
-          "prezzo": 1.899,
+          "prezzo": 1.889,
           "isSelf": true,
-          "dtComu": "30/11/2026 09:37:20"
+          "dtComu": "01/12/2026 10:38:41"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.169,
           "isSelf": false,
-          "dtComu": "30/11/2026 09:37:20"
+          "dtComu": "01/12/2026 10:38:41"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.169,
           "isSelf": true,
-          "dtComu": "30/11/2026 09:37:20"
+          "dtComu": "01/12/2026 10:38:41"
         },
         {
           "carburante": "Benzina WR 100",
           "prezzo": 2.159,
           "isSelf": false,
-          "dtComu": "30/11/2026 09:37:20"
+          "dtComu": "01/12/2026 10:38:41"
         },
         {
           "carburante": "Benzina WR 100",
           "prezzo": 2.159,
           "isSelf": true,
-          "dtComu": "30/11/2026 09:37:20"
+          "dtComu": "01/12/2026 10:38:41"
         }
       ]
     },
@@ -1412,16 +1412,16 @@
       "gasolio_self": null,
       "gasolio_servito": null,
       "gpl_self": null,
-      "gpl_servito": 0.859,
+      "gpl_servito": 0.849,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "28/11/2026 09:00:50",
+      "aggiornato": "01/12/2026 19:03:33",
       "prezziDettaglio": [
         {
           "carburante": "GPL",
-          "prezzo": 0.859,
+          "prezzo": 0.849,
           "isSelf": false,
-          "dtComu": "28/11/2026 09:00:50"
+          "dtComu": "01/12/2026 19:03:33"
         }
       ]
     },
@@ -1499,27 +1499,27 @@
       "comune": "CASTELLETTO SOPRA TICINO",
       "lat": 45.7102116,
       "lng": 8.5901649,
-      "benzina_self": 1.889,
+      "benzina_self": 1.879,
       "benzina_servito": null,
-      "gasolio_self": 2.169,
+      "gasolio_self": 2.159,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": 0.849,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 08:30:45",
+      "aggiornato": "01/12/2026 08:30:53",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.889,
+          "prezzo": 1.879,
           "isSelf": true,
-          "dtComu": "30/11/2026 08:30:45"
+          "dtComu": "01/12/2026 08:30:53"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.169,
+          "prezzo": 2.159,
           "isSelf": true,
-          "dtComu": "30/11/2026 22:02:24"
+          "dtComu": "01/12/2026 08:30:53"
         },
         {
           "carburante": "GPL",
@@ -1529,9 +1529,9 @@
         },
         {
           "carburante": "DieselMax",
-          "prezzo": 2.239,
+          "prezzo": 2.229,
           "isSelf": true,
-          "dtComu": "30/11/2026 22:02:24"
+          "dtComu": "01/12/2026 08:30:53"
         }
       ]
     },
@@ -1617,13 +1617,13 @@
       "gpl_servito": 0.939,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "29/11/2026 07:58:07",
+      "aggiornato": "02/12/2026 06:10:10",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 2.299,
           "isSelf": false,
-          "dtComu": "29/11/2026 07:58:07"
+          "dtComu": "02/12/2026 06:10:10"
         },
         {
           "carburante": "Benzina",
@@ -1635,7 +1635,7 @@
           "carburante": "Gasolio",
           "prezzo": 2.558,
           "isSelf": false,
-          "dtComu": "29/11/2026 07:58:07"
+          "dtComu": "02/12/2026 06:10:10"
         },
         {
           "carburante": "Gasolio",
@@ -1647,13 +1647,13 @@
           "carburante": "GPL",
           "prezzo": 0.939,
           "isSelf": false,
-          "dtComu": "29/11/2026 07:58:07"
+          "dtComu": "02/12/2026 06:10:10"
         },
         {
           "carburante": "Gasolio Ecoplus",
           "prezzo": 2.598,
           "isSelf": false,
-          "dtComu": "29/11/2026 07:58:07"
+          "dtComu": "02/12/2026 06:10:10"
         },
         {
           "carburante": "Gasolio Ecoplus",
@@ -1680,13 +1680,13 @@
       "gpl_servito": 0.939,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "29/11/2026 06:31:11",
+      "aggiornato": "02/12/2026 05:58:07",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 2.299,
           "isSelf": false,
-          "dtComu": "29/11/2026 06:31:11"
+          "dtComu": "02/12/2026 05:58:07"
         },
         {
           "carburante": "Benzina",
@@ -1698,7 +1698,7 @@
           "carburante": "Gasolio",
           "prezzo": 2.558,
           "isSelf": false,
-          "dtComu": "29/11/2026 06:31:11"
+          "dtComu": "02/12/2026 05:58:07"
         },
         {
           "carburante": "Gasolio",
@@ -1710,13 +1710,13 @@
           "carburante": "GPL",
           "prezzo": 0.939,
           "isSelf": false,
-          "dtComu": "29/11/2026 06:31:11"
+          "dtComu": "02/12/2026 05:58:07"
         },
         {
           "carburante": "Gasolio Ecoplus",
           "prezzo": 2.558,
           "isSelf": false,
-          "dtComu": "29/11/2026 06:31:11"
+          "dtComu": "02/12/2026 05:58:07"
         },
         {
           "carburante": "Gasolio Ecoplus",
@@ -1831,45 +1831,45 @@
       "comune": "DORMELLETTO",
       "lat": 45.74527737813549,
       "lng": 8.565547322090197,
-      "benzina_self": 1.979,
-      "benzina_servito": 1.979,
+      "benzina_self": 1.899,
+      "benzina_servito": 1.899,
       "gasolio_self": 2.199,
       "gasolio_servito": 2.199,
       "gpl_self": null,
       "gpl_servito": 0.859,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "01/12/2026 05:01:48",
+      "aggiornato": "02/12/2026 07:15:12",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.979,
+          "prezzo": 1.899,
           "isSelf": false,
-          "dtComu": "01/12/2026 05:01:48"
+          "dtComu": "02/12/2026 07:15:12"
         },
         {
           "carburante": "Benzina",
-          "prezzo": 1.979,
+          "prezzo": 1.899,
           "isSelf": true,
-          "dtComu": "01/12/2026 05:01:48"
+          "dtComu": "02/12/2026 07:15:12"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.199,
           "isSelf": false,
-          "dtComu": "01/12/2026 05:01:48"
+          "dtComu": "02/12/2026 07:15:12"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.199,
           "isSelf": true,
-          "dtComu": "01/12/2026 05:01:48"
+          "dtComu": "02/12/2026 07:15:12"
         },
         {
           "carburante": "GPL",
           "prezzo": 0.859,
           "isSelf": false,
-          "dtComu": "01/12/2026 05:01:48"
+          "dtComu": "02/12/2026 07:15:12"
         }
       ]
     },
@@ -1974,25 +1974,25 @@
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "01/12/2026 06:12:43",
+      "aggiornato": "02/12/2026 06:12:34",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 1.879,
           "isSelf": true,
-          "dtComu": "01/12/2026 06:12:43"
+          "dtComu": "02/12/2026 06:12:34"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.159,
           "isSelf": true,
-          "dtComu": "01/12/2026 06:12:43"
+          "dtComu": "02/12/2026 06:12:34"
         },
         {
           "carburante": "Supreme Diesel",
           "prezzo": 2.359,
           "isSelf": true,
-          "dtComu": "01/12/2026 06:12:43"
+          "dtComu": "02/12/2026 06:12:34"
         }
       ]
     },
@@ -2088,7 +2088,7 @@
           "carburante": "GPL",
           "prezzo": 0.859,
           "isSelf": false,
-          "dtComu": "27/11/2026 21:43:48"
+          "dtComu": "01/12/2026 21:43:07"
         }
       ]
     },
@@ -2164,27 +2164,27 @@
       "comune": "GATTICO-VERUNO",
       "lat": 45.7093614,
       "lng": 8.5258632,
-      "benzina_self": 1.919,
+      "benzina_self": 1.899,
       "benzina_servito": null,
-      "gasolio_self": 2.199,
+      "gasolio_self": 2.179,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "26/11/2026 07:47:24",
+      "aggiornato": "01/12/2026 08:12:33",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.919,
+          "prezzo": 1.899,
           "isSelf": true,
-          "dtComu": "26/11/2026 07:47:24"
+          "dtComu": "01/12/2026 08:12:33"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.199,
+          "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "26/11/2026 07:47:24"
+          "dtComu": "01/12/2026 08:12:33"
         }
       ]
     },
@@ -2199,43 +2199,43 @@
       "lng": 8.494067192077637,
       "benzina_self": 1.899,
       "benzina_servito": 2.029,
-      "gasolio_self": 2.189,
-      "gasolio_servito": 2.389,
+      "gasolio_self": 2.179,
+      "gasolio_servito": 2.379,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": 1.869,
-      "aggiornato": "30/11/2026 09:14:43",
+      "aggiornato": "01/12/2026 09:07:36",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 2.029,
           "isSelf": false,
-          "dtComu": "30/11/2026 09:14:43"
+          "dtComu": "01/12/2026 09:07:36"
         },
         {
           "carburante": "Benzina",
           "prezzo": 1.899,
           "isSelf": true,
-          "dtComu": "30/11/2026 09:14:43"
+          "dtComu": "01/12/2026 09:07:36"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.389,
+          "prezzo": 2.379,
           "isSelf": false,
-          "dtComu": "30/11/2026 09:14:43"
+          "dtComu": "01/12/2026 09:07:36"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.189,
+          "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "30/11/2026 09:14:43"
+          "dtComu": "01/12/2026 09:07:36"
         },
         {
           "carburante": "Metano",
           "prezzo": 1.869,
           "isSelf": false,
-          "dtComu": "30/11/2026 09:14:43"
+          "dtComu": "01/12/2026 09:07:36"
         }
       ]
     },
@@ -2491,27 +2491,27 @@
       "comune": "GOZZANO",
       "lat": 45.74276521133686,
       "lng": 8.435453474521637,
-      "benzina_self": 1.889,
+      "benzina_self": 1.879,
       "benzina_servito": null,
-      "gasolio_self": 2.179,
+      "gasolio_self": 2.178,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 19:09:05",
+      "aggiornato": "01/12/2026 19:08:03",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.889,
+          "prezzo": 1.879,
           "isSelf": true,
-          "dtComu": "30/11/2026 19:09:05"
+          "dtComu": "01/12/2026 19:08:03"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.179,
+          "prezzo": 2.178,
           "isSelf": true,
-          "dtComu": "30/11/2026 19:09:05"
+          "dtComu": "01/12/2026 19:08:03"
         }
       ]
     },
@@ -2634,49 +2634,49 @@
       "lng": 8.34009849933625,
       "benzina_self": 1.899,
       "benzina_servito": 1.899,
-      "gasolio_self": 2.199,
-      "gasolio_servito": 2.199,
+      "gasolio_self": 2.179,
+      "gasolio_servito": 2.179,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 08:00:51",
+      "aggiornato": "02/12/2026 06:08:42",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 1.899,
           "isSelf": false,
-          "dtComu": "30/11/2026 08:00:51"
+          "dtComu": "02/12/2026 06:08:42"
         },
         {
           "carburante": "Benzina",
           "prezzo": 1.899,
           "isSelf": true,
-          "dtComu": "30/11/2026 08:00:51"
+          "dtComu": "02/12/2026 06:08:42"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.199,
+          "prezzo": 2.179,
           "isSelf": false,
-          "dtComu": "30/11/2026 08:00:51"
+          "dtComu": "02/12/2026 06:08:42"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.199,
+          "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "30/11/2026 08:00:51"
+          "dtComu": "02/12/2026 06:08:42"
         },
         {
           "carburante": "Gasolio Premium",
-          "prezzo": 2.399,
+          "prezzo": 2.379,
           "isSelf": false,
-          "dtComu": "30/11/2026 08:00:51"
+          "dtComu": "02/12/2026 06:08:42"
         },
         {
           "carburante": "Gasolio Premium",
-          "prezzo": 2.399,
+          "prezzo": 2.379,
           "isSelf": true,
-          "dtComu": "30/11/2026 08:00:51"
+          "dtComu": "02/12/2026 06:08:42"
         }
       ]
     },
@@ -2766,7 +2766,7 @@
           "carburante": "Blue Super",
           "prezzo": 1.817,
           "isSelf": true,
-          "dtComu": "30/11/2026 07:02:29"
+          "dtComu": "02/12/2026 07:04:09"
         },
         {
           "carburante": "Blue Diesel",
@@ -2824,33 +2824,33 @@
       "comune": "MARANO TICINO",
       "lat": 45.6358830743925,
       "lng": 8.622824549674988,
-      "benzina_self": 1.889,
+      "benzina_self": 1.879,
       "benzina_servito": null,
-      "gasolio_self": 2.159,
+      "gasolio_self": 2.158,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": 0.789,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 19:05:15",
+      "aggiornato": "01/12/2026 19:04:38",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.889,
+          "prezzo": 1.879,
           "isSelf": true,
-          "dtComu": "30/11/2026 19:05:15"
+          "dtComu": "01/12/2026 19:04:38"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.159,
+          "prezzo": 2.158,
           "isSelf": true,
-          "dtComu": "30/11/2026 19:05:15"
+          "dtComu": "01/12/2026 19:04:38"
         },
         {
           "carburante": "GPL",
           "prezzo": 0.789,
           "isSelf": false,
-          "dtComu": "30/11/2026 09:08:42"
+          "dtComu": "01/12/2026 09:10:06"
         }
       ]
     },
@@ -2871,25 +2871,25 @@
       "gpl_servito": 0.789,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 15:00:19",
+      "aggiornato": "01/12/2026 20:31:23",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 1.869,
           "isSelf": true,
-          "dtComu": "30/11/2026 15:00:19"
+          "dtComu": "01/12/2026 20:31:23"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.149,
           "isSelf": true,
-          "dtComu": "30/11/2026 15:00:19"
+          "dtComu": "01/12/2026 20:31:23"
         },
         {
           "carburante": "GPL",
           "prezzo": 0.789,
           "isSelf": false,
-          "dtComu": "30/11/2026 20:32:58"
+          "dtComu": "01/12/2026 20:31:24"
         }
       ]
     },
@@ -2910,13 +2910,13 @@
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 06:35:08",
+      "aggiornato": "02/12/2026 07:03:07",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 1.899,
           "isSelf": false,
-          "dtComu": "30/11/2026 06:35:08"
+          "dtComu": "02/12/2026 07:03:07"
         },
         {
           "carburante": "Benzina",
@@ -2928,13 +2928,13 @@
           "carburante": "Gasolio",
           "prezzo": 2.179,
           "isSelf": false,
-          "dtComu": "29/11/2026 06:35:09"
+          "dtComu": "02/12/2026 07:03:07"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "28/11/2026 19:49:11"
+          "dtComu": "01/12/2026 19:37:06"
         }
       ]
     },
@@ -2955,49 +2955,49 @@
       "gpl_servito": 0.839,
       "metano_self": null,
       "metano_servito": 2.179,
-      "aggiornato": "24/11/2026 08:14:25",
+      "aggiornato": "01/12/2026 09:55:09",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 2.16,
           "isSelf": false,
-          "dtComu": "24/11/2026 08:14:25"
+          "dtComu": "01/12/2026 09:55:09"
         },
         {
           "carburante": "Benzina",
           "prezzo": 1.94,
           "isSelf": true,
-          "dtComu": "24/11/2026 08:14:25"
+          "dtComu": "01/12/2026 09:55:09"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.42,
           "isSelf": false,
-          "dtComu": "24/11/2026 08:14:25"
+          "dtComu": "01/12/2026 09:55:10"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.2,
           "isSelf": true,
-          "dtComu": "24/11/2026 08:14:25"
+          "dtComu": "01/12/2026 09:55:10"
         },
         {
           "carburante": "Metano",
           "prezzo": 2.179,
           "isSelf": false,
-          "dtComu": "24/11/2026 08:14:25"
+          "dtComu": "01/12/2026 09:55:10"
         },
         {
           "carburante": "GPL",
           "prezzo": 0.839,
           "isSelf": false,
-          "dtComu": "24/11/2026 08:14:25"
+          "dtComu": "01/12/2026 09:55:10"
         },
         {
           "carburante": "Blue Diesel",
           "prezzo": 2.52,
           "isSelf": false,
-          "dtComu": "24/11/2026 08:14:25"
+          "dtComu": "01/12/2026 09:55:09"
         }
       ]
     },
@@ -3087,7 +3087,7 @@
           "carburante": "Gasolio",
           "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "29/11/2026 01:05:06"
+          "dtComu": "02/12/2026 01:05:04"
         }
       ]
     },
@@ -3354,19 +3354,19 @@
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "29/11/2026 14:07:12",
+      "aggiornato": "01/12/2026 14:09:07",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 1.899,
           "isSelf": true,
-          "dtComu": "29/11/2026 14:07:12"
+          "dtComu": "01/12/2026 14:09:07"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "29/11/2026 14:07:12"
+          "dtComu": "01/12/2026 14:09:07"
         }
       ]
     },
@@ -3399,7 +3399,7 @@
           "carburante": "Benzina",
           "prezzo": 1.929,
           "isSelf": true,
-          "dtComu": "28/11/2026 20:31:11"
+          "dtComu": "01/12/2026 15:04:03"
         },
         {
           "carburante": "Gasolio",
@@ -3411,7 +3411,7 @@
           "carburante": "Gasolio",
           "prezzo": 2.197,
           "isSelf": true,
-          "dtComu": "28/11/2026 20:31:11"
+          "dtComu": "01/12/2026 15:04:03"
         }
       ]
     },
@@ -3516,13 +3516,13 @@
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "27/11/2026 17:36:38",
+      "aggiornato": "01/12/2026 08:30:28",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 1.879,
           "isSelf": true,
-          "dtComu": "27/11/2026 17:36:38"
+          "dtComu": "01/12/2026 08:30:28"
         },
         {
           "carburante": "Gasolio",
@@ -3549,49 +3549,49 @@
       "gpl_servito": 0.849,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "26/11/2026 09:30:28",
+      "aggiornato": "01/12/2026 09:30:30",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 2.239,
           "isSelf": false,
-          "dtComu": "26/11/2026 09:30:28"
+          "dtComu": "01/12/2026 09:30:30"
         },
         {
           "carburante": "Benzina",
           "prezzo": 1.989,
           "isSelf": true,
-          "dtComu": "26/11/2026 09:30:28"
+          "dtComu": "01/12/2026 09:30:30"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.449,
           "isSelf": false,
-          "dtComu": "26/11/2026 09:30:28"
+          "dtComu": "01/12/2026 09:30:30"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.199,
           "isSelf": true,
-          "dtComu": "26/11/2026 09:30:28"
+          "dtComu": "01/12/2026 09:30:30"
         },
         {
           "carburante": "GPL",
           "prezzo": 0.849,
           "isSelf": false,
-          "dtComu": "26/11/2026 08:56:21"
+          "dtComu": "01/12/2026 09:30:30"
         },
         {
           "carburante": "HVO",
           "prezzo": 2.449,
           "isSelf": false,
-          "dtComu": "26/11/2026 09:30:28"
+          "dtComu": "01/12/2026 09:30:30"
         },
         {
           "carburante": "HVO",
           "prezzo": 2.199,
           "isSelf": true,
-          "dtComu": "26/11/2026 09:30:28"
+          "dtComu": "01/12/2026 09:30:30"
         }
       ]
     },
@@ -3721,7 +3721,7 @@
       "benzina_self": 1.905,
       "benzina_servito": 2.125,
       "gasolio_self": 2.185,
-      "gasolio_servito": 2.295,
+      "gasolio_servito": 2.395,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
@@ -3742,9 +3742,9 @@
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.295,
+          "prezzo": 2.395,
           "isSelf": false,
-          "dtComu": "01/12/2026 07:07:09"
+          "dtComu": "02/12/2026 07:28:08"
         },
         {
           "carburante": "Gasolio",
@@ -3960,37 +3960,37 @@
       "lng": 8.604927326516774,
       "benzina_self": 1.899,
       "benzina_servito": 2.109,
-      "gasolio_self": 2.189,
-      "gasolio_servito": 2.399,
+      "gasolio_self": 2.179,
+      "gasolio_servito": 2.389,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "28/11/2026 18:43:23",
+      "aggiornato": "01/12/2026 17:50:43",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 2.109,
           "isSelf": false,
-          "dtComu": "28/11/2026 18:43:23"
+          "dtComu": "01/12/2026 17:50:43"
         },
         {
           "carburante": "Benzina",
           "prezzo": 1.899,
           "isSelf": true,
-          "dtComu": "28/11/2026 18:43:23"
+          "dtComu": "01/12/2026 17:50:43"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.399,
+          "prezzo": 2.389,
           "isSelf": false,
-          "dtComu": "28/11/2026 18:43:23"
+          "dtComu": "01/12/2026 17:50:43"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.189,
+          "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "28/11/2026 18:43:23"
+          "dtComu": "01/12/2026 17:50:43"
         }
       ]
     },
@@ -4217,19 +4217,19 @@
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "27/11/2026 13:36:36",
+      "aggiornato": "01/12/2026 12:03:33",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 1.897,
           "isSelf": true,
-          "dtComu": "27/11/2026 13:36:36"
+          "dtComu": "01/12/2026 12:03:33"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.157,
           "isSelf": true,
-          "dtComu": "27/11/2026 13:36:36"
+          "dtComu": "01/12/2026 12:03:33"
         }
       ]
     },
@@ -4356,27 +4356,27 @@
       "comune": "NOVARA",
       "lat": 45.4499479,
       "lng": 8.6657761,
-      "benzina_self": 1.929,
+      "benzina_self": 1.899,
       "benzina_servito": null,
-      "gasolio_self": 2.189,
+      "gasolio_self": 2.178,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 14:35:22",
+      "aggiornato": "01/12/2026 18:18:01",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.929,
+          "prezzo": 1.899,
           "isSelf": true,
-          "dtComu": "30/11/2026 14:35:22"
+          "dtComu": "01/12/2026 18:18:01"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.189,
+          "prezzo": 2.178,
           "isSelf": true,
-          "dtComu": "30/11/2026 14:35:22"
+          "dtComu": "01/12/2026 18:18:01"
         }
       ]
     },
@@ -4409,45 +4409,45 @@
       "comune": "NOVARA",
       "lat": 45.449035888061246,
       "lng": 8.66714335799406,
-      "benzina_self": 1.979,
-      "benzina_servito": 2.209,
+      "benzina_self": 1.939,
+      "benzina_servito": 2.169,
       "gasolio_self": 2.209,
       "gasolio_servito": 2.439,
       "gpl_self": null,
-      "gpl_servito": 0.779,
+      "gpl_servito": 0.849,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "24/11/2026 17:58:03",
+      "aggiornato": "01/12/2026 10:48:42",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 2.209,
+          "prezzo": 2.169,
           "isSelf": false,
-          "dtComu": "24/11/2026 17:58:03"
+          "dtComu": "01/12/2026 10:48:42"
         },
         {
           "carburante": "Benzina",
-          "prezzo": 1.979,
+          "prezzo": 1.939,
           "isSelf": true,
-          "dtComu": "24/11/2026 17:58:03"
+          "dtComu": "01/12/2026 10:48:42"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.439,
           "isSelf": false,
-          "dtComu": "24/11/2026 17:58:04"
+          "dtComu": "01/12/2026 10:48:42"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.209,
           "isSelf": true,
-          "dtComu": "24/11/2026 17:58:04"
+          "dtComu": "01/12/2026 10:48:42"
         },
         {
           "carburante": "GPL",
-          "prezzo": 0.779,
+          "prezzo": 0.849,
           "isSelf": false,
-          "dtComu": "24/11/2026 17:58:03"
+          "dtComu": "01/12/2026 10:48:42"
         }
       ]
     },
@@ -4505,27 +4505,27 @@
       "comune": "NOVARA",
       "lat": 45.46473395667196,
       "lng": 8.625935980273653,
-      "benzina_self": 1.919,
+      "benzina_self": 1.899,
       "benzina_servito": null,
-      "gasolio_self": 2.189,
+      "gasolio_self": 2.179,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "27/11/2026 17:44:20",
+      "aggiornato": "01/12/2026 11:12:04",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.919,
+          "prezzo": 1.899,
           "isSelf": true,
-          "dtComu": "27/11/2026 17:44:20"
+          "dtComu": "01/12/2026 11:12:04"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.189,
+          "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "27/11/2026 17:44:18"
+          "dtComu": "01/12/2026 11:11:57"
         }
       ]
     },
@@ -4540,25 +4540,25 @@
       "lng": 8.624487171793021,
       "benzina_self": 1.899,
       "benzina_servito": null,
-      "gasolio_self": 2.189,
+      "gasolio_self": 2.168,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 19:02:31",
+      "aggiornato": "01/12/2026 09:04:38",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 1.899,
           "isSelf": true,
-          "dtComu": "30/11/2026 19:02:31"
+          "dtComu": "01/12/2026 09:04:38"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.189,
+          "prezzo": 2.168,
           "isSelf": true,
-          "dtComu": "30/11/2026 09:04:24"
+          "dtComu": "01/12/2026 19:02:30"
         }
       ]
     },
@@ -4604,27 +4604,27 @@
       "comune": "NOVARA",
       "lat": 45.4375897,
       "lng": 8.6060805,
-      "benzina_self": 1.919,
+      "benzina_self": 1.899,
       "benzina_servito": null,
-      "gasolio_self": 2.199,
+      "gasolio_self": 2.179,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "26/11/2026 07:47:29",
+      "aggiornato": "01/12/2026 08:12:38",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.919,
+          "prezzo": 1.899,
           "isSelf": true,
-          "dtComu": "26/11/2026 07:47:29"
+          "dtComu": "01/12/2026 08:12:38"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.199,
+          "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "26/11/2026 07:47:29"
+          "dtComu": "01/12/2026 08:12:38"
         }
       ]
     },
@@ -4637,27 +4637,27 @@
       "comune": "NOVARA",
       "lat": 45.43516024407655,
       "lng": 8.631497552618294,
-      "benzina_self": 1.919,
+      "benzina_self": 1.899,
       "benzina_servito": null,
-      "gasolio_self": 2.199,
+      "gasolio_self": 2.179,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "26/11/2026 07:47:21",
+      "aggiornato": "01/12/2026 08:12:31",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.919,
+          "prezzo": 1.899,
           "isSelf": true,
-          "dtComu": "26/11/2026 07:47:21"
+          "dtComu": "01/12/2026 08:12:31"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.199,
+          "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "26/11/2026 07:47:21"
+          "dtComu": "01/12/2026 08:12:31"
         }
       ]
     },
@@ -4727,39 +4727,39 @@
       "comune": "NOVARA",
       "lat": 45.468334580874675,
       "lng": 8.660130813716478,
-      "benzina_self": 1.999,
+      "benzina_self": 1.979,
       "benzina_servito": 2.449,
-      "gasolio_self": 2.269,
+      "gasolio_self": 2.249,
       "gasolio_servito": 2.649,
       "gpl_self": null,
       "gpl_servito": 0.959,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 05:55:05",
+      "aggiornato": "02/12/2026 06:34:14",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 2.449,
           "isSelf": false,
-          "dtComu": "30/11/2026 05:55:05"
+          "dtComu": "02/12/2026 06:34:14"
         },
         {
           "carburante": "Benzina",
-          "prezzo": 1.999,
+          "prezzo": 1.979,
           "isSelf": true,
-          "dtComu": "30/11/2026 02:16:04"
+          "dtComu": "01/12/2026 22:10:10"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.649,
           "isSelf": false,
-          "dtComu": "30/11/2026 05:55:05"
+          "dtComu": "02/12/2026 06:34:14"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.269,
+          "prezzo": 2.249,
           "isSelf": true,
-          "dtComu": "30/11/2026 18:13:19"
+          "dtComu": "01/12/2026 22:10:10"
         },
         {
           "carburante": "GPL",
@@ -4771,13 +4771,13 @@
           "carburante": "HVO",
           "prezzo": 2.619,
           "isSelf": false,
-          "dtComu": "30/11/2026 05:55:05"
+          "dtComu": "02/12/2026 06:34:14"
         },
         {
           "carburante": "HVO",
-          "prezzo": 2.239,
+          "prezzo": 2.219,
           "isSelf": true,
-          "dtComu": "30/11/2026 18:13:19"
+          "dtComu": "01/12/2026 22:10:10"
         }
       ]
     },
@@ -4829,27 +4829,27 @@
       "comune": "NOVARA",
       "lat": 45.46398435665939,
       "lng": 8.625396152114831,
-      "benzina_self": 1.919,
+      "benzina_self": 1.899,
       "benzina_servito": null,
-      "gasolio_self": 2.199,
+      "gasolio_self": 2.179,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "26/11/2026 07:47:25",
+      "aggiornato": "01/12/2026 08:12:34",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.919,
+          "prezzo": 1.899,
           "isSelf": true,
-          "dtComu": "26/11/2026 07:47:25"
+          "dtComu": "01/12/2026 08:12:34"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.199,
+          "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "26/11/2026 07:47:25"
+          "dtComu": "01/12/2026 08:12:34"
         }
       ]
     },
@@ -4862,27 +4862,27 @@
       "comune": "NOVARA",
       "lat": 45.445719347804506,
       "lng": 8.637042157077758,
-      "benzina_self": 1.919,
+      "benzina_self": 1.899,
       "benzina_servito": null,
-      "gasolio_self": 2.199,
+      "gasolio_self": 2.179,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "26/11/2026 07:47:26",
+      "aggiornato": "01/12/2026 08:12:34",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.919,
+          "prezzo": 1.899,
           "isSelf": true,
-          "dtComu": "26/11/2026 07:47:26"
+          "dtComu": "01/12/2026 08:12:34"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.199,
+          "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "26/11/2026 07:47:26"
+          "dtComu": "01/12/2026 08:12:34"
         }
       ]
     },
@@ -4895,27 +4895,27 @@
       "comune": "NOVARA",
       "lat": 45.43660113694155,
       "lng": 8.60421183795927,
-      "benzina_self": 1.919,
+      "benzina_self": 1.899,
       "benzina_servito": null,
-      "gasolio_self": 2.199,
+      "gasolio_self": 2.179,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "26/11/2026 07:47:26",
+      "aggiornato": "01/12/2026 08:12:35",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.919,
+          "prezzo": 1.899,
           "isSelf": true,
-          "dtComu": "26/11/2026 07:47:26"
+          "dtComu": "01/12/2026 08:12:35"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.199,
+          "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "26/11/2026 07:47:26"
+          "dtComu": "01/12/2026 08:12:35"
         }
       ]
     },
@@ -4969,13 +4969,13 @@
       "gpl_servito": null,
       "metano_self": 1.999,
       "metano_servito": null,
-      "aggiornato": "28/11/2026 21:39:50",
+      "aggiornato": "01/12/2026 21:45:50",
       "prezziDettaglio": [
         {
           "carburante": "Metano",
           "prezzo": 1.999,
           "isSelf": true,
-          "dtComu": "28/11/2026 21:39:50"
+          "dtComu": "01/12/2026 21:45:50"
         }
       ]
     },
@@ -4996,25 +4996,25 @@
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "28/11/2026 06:10:17",
+      "aggiornato": "01/12/2026 21:44:24",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 1.9,
           "isSelf": true,
-          "dtComu": "28/11/2026 06:10:17"
+          "dtComu": "01/12/2026 21:44:24"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.18,
           "isSelf": true,
-          "dtComu": "28/11/2026 06:10:17"
+          "dtComu": "01/12/2026 21:44:24"
         },
         {
           "carburante": "Blue Diesel",
           "prezzo": 2.28,
           "isSelf": true,
-          "dtComu": "28/11/2026 06:10:17"
+          "dtComu": "01/12/2026 21:44:24"
         }
       ]
     },
@@ -5138,45 +5138,45 @@
       "comune": "NOVARA",
       "lat": 45.436651692236396,
       "lng": 8.633881813811286,
-      "benzina_self": 1.929,
-      "benzina_servito": 2.179,
-      "gasolio_self": 2.209,
-      "gasolio_servito": 2.459,
+      "benzina_self": 1.919,
+      "benzina_servito": 2.169,
+      "gasolio_self": 2.188,
+      "gasolio_servito": 2.438,
       "gpl_self": null,
       "gpl_servito": 0.784,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "01/12/2026 07:40:55",
+      "aggiornato": "01/12/2026 17:59:29",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 2.179,
+          "prezzo": 2.169,
           "isSelf": false,
-          "dtComu": "01/12/2026 07:40:55"
+          "dtComu": "01/12/2026 17:59:29"
         },
         {
           "carburante": "Benzina",
-          "prezzo": 1.929,
+          "prezzo": 1.919,
           "isSelf": true,
-          "dtComu": "01/12/2026 07:40:55"
+          "dtComu": "01/12/2026 17:59:29"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.459,
+          "prezzo": 2.438,
           "isSelf": false,
-          "dtComu": "01/12/2026 07:40:55"
+          "dtComu": "01/12/2026 17:59:29"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.209,
+          "prezzo": 2.188,
           "isSelf": true,
-          "dtComu": "01/12/2026 07:40:55"
+          "dtComu": "01/12/2026 17:59:29"
         },
         {
           "carburante": "GPL",
           "prezzo": 0.784,
           "isSelf": false,
-          "dtComu": "01/12/2026 07:40:55"
+          "dtComu": "01/12/2026 17:59:29"
         }
       ]
     },
@@ -5209,7 +5209,7 @@
           "carburante": "Gasolio",
           "prezzo": 2.189,
           "isSelf": true,
-          "dtComu": "28/11/2026 22:01:38"
+          "dtComu": "01/12/2026 22:01:52"
         },
         {
           "carburante": "GPL",
@@ -5221,7 +5221,7 @@
           "carburante": "HVOlution",
           "prezzo": 2.169,
           "isSelf": true,
-          "dtComu": "28/11/2026 22:01:38"
+          "dtComu": "01/12/2026 22:01:52"
         }
       ]
     },
@@ -5313,7 +5313,7 @@
       "comune": "OLEGGIO",
       "lat": 45.591184000123,
       "lng": 8.672263000123,
-      "benzina_self": 1.899,
+      "benzina_self": 1.879,
       "benzina_servito": null,
       "gasolio_self": 2.169,
       "gasolio_servito": null,
@@ -5321,25 +5321,25 @@
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 09:37:26",
+      "aggiornato": "01/12/2026 10:39:31",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.899,
+          "prezzo": 1.879,
           "isSelf": true,
-          "dtComu": "30/11/2026 09:37:26"
+          "dtComu": "01/12/2026 10:39:31"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.169,
           "isSelf": true,
-          "dtComu": "30/11/2026 09:37:26"
+          "dtComu": "01/12/2026 10:39:31"
         },
         {
           "carburante": "Benzina WR 100",
           "prezzo": 1.799,
           "isSelf": true,
-          "dtComu": "30/11/2026 09:37:26"
+          "dtComu": "01/12/2026 10:39:31"
         }
       ]
     },
@@ -5352,45 +5352,45 @@
       "comune": "OLEGGIO",
       "lat": 45.58875590252208,
       "lng": 8.6384779214859,
-      "benzina_self": 1.909,
-      "benzina_servito": 2.119,
+      "benzina_self": 1.879,
+      "benzina_servito": 2.089,
       "gasolio_self": 2.169,
       "gasolio_servito": 2.379,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 17:40:28",
+      "aggiornato": "02/12/2026 07:44:23",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 2.119,
+          "prezzo": 2.089,
           "isSelf": false,
-          "dtComu": "30/11/2026 17:40:28"
+          "dtComu": "02/12/2026 07:44:23"
         },
         {
           "carburante": "Benzina",
-          "prezzo": 1.909,
+          "prezzo": 1.879,
           "isSelf": true,
-          "dtComu": "30/11/2026 17:40:28"
+          "dtComu": "02/12/2026 07:44:23"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.379,
           "isSelf": false,
-          "dtComu": "30/11/2026 17:40:28"
+          "dtComu": "02/12/2026 07:44:23"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.169,
           "isSelf": true,
-          "dtComu": "30/11/2026 17:40:28"
+          "dtComu": "02/12/2026 07:44:23"
         },
         {
           "carburante": "Supreme Diesel",
           "prezzo": 2.369,
           "isSelf": true,
-          "dtComu": "30/11/2026 17:40:28"
+          "dtComu": "02/12/2026 07:44:23"
         }
       ]
     },
@@ -5403,27 +5403,27 @@
       "comune": "OLEGGIO",
       "lat": 45.594871402835174,
       "lng": 8.623468675393724,
-      "benzina_self": 1.889,
+      "benzina_self": 1.879,
       "benzina_servito": null,
-      "gasolio_self": 2.159,
+      "gasolio_self": 2.158,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 19:09:07",
+      "aggiornato": "01/12/2026 19:08:04",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.889,
+          "prezzo": 1.879,
           "isSelf": true,
-          "dtComu": "30/11/2026 19:09:07"
+          "dtComu": "01/12/2026 19:08:04"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.159,
+          "prezzo": 2.158,
           "isSelf": true,
-          "dtComu": "30/11/2026 19:09:07"
+          "dtComu": "01/12/2026 19:08:04"
         }
       ]
     },
@@ -5519,13 +5519,13 @@
           "carburante": "Benzina WR 100",
           "prezzo": 2.2,
           "isSelf": true,
-          "dtComu": "29/11/2026 19:07:07"
+          "dtComu": "01/12/2026 11:37:08"
         },
         {
           "carburante": "HVO",
           "prezzo": 2.149,
           "isSelf": true,
-          "dtComu": "29/11/2026 19:07:07"
+          "dtComu": "01/12/2026 11:37:08"
         }
       ]
     },
@@ -5546,31 +5546,31 @@
       "gpl_servito": 0.809,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 07:41:23",
+      "aggiornato": "02/12/2026 07:49:20",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 2.11,
           "isSelf": false,
-          "dtComu": "30/11/2026 07:41:23"
+          "dtComu": "02/12/2026 07:49:20"
         },
         {
           "carburante": "Benzina",
           "prezzo": 1.9,
           "isSelf": true,
-          "dtComu": "30/11/2026 07:41:23"
+          "dtComu": "02/12/2026 07:49:20"
         },
         {
           "carburante": "GPL",
           "prezzo": 0.809,
           "isSelf": false,
-          "dtComu": "30/11/2026 07:41:23"
+          "dtComu": "02/12/2026 07:49:20"
         },
         {
           "carburante": "Blue Super",
           "prezzo": 2.26,
           "isSelf": false,
-          "dtComu": "30/11/2026 07:41:23"
+          "dtComu": "02/12/2026 07:49:20"
         },
         {
           "carburante": "Blue Super",
@@ -5582,25 +5582,25 @@
           "carburante": "Gasolio Alpino",
           "prezzo": 2.39,
           "isSelf": false,
-          "dtComu": "30/11/2026 07:41:23"
+          "dtComu": "02/12/2026 07:49:20"
         },
         {
           "carburante": "Gasolio Alpino",
           "prezzo": 2.18,
           "isSelf": true,
-          "dtComu": "30/11/2026 07:41:23"
+          "dtComu": "02/12/2026 07:49:20"
         },
         {
           "carburante": "Blu Diesel Alpino",
           "prezzo": 2.49,
           "isSelf": false,
-          "dtComu": "30/11/2026 07:41:23"
+          "dtComu": "02/12/2026 07:49:20"
         },
         {
           "carburante": "Blu Diesel Alpino",
           "prezzo": 2.28,
           "isSelf": true,
-          "dtComu": "30/11/2026 07:41:23"
+          "dtComu": "02/12/2026 07:49:20"
         }
       ]
     },
@@ -5613,7 +5613,7 @@
       "comune": "PARUZZARO",
       "lat": 45.72843463993083,
       "lng": 8.497560024261475,
-      "benzina_self": 1.899,
+      "benzina_self": 1.879,
       "benzina_servito": null,
       "gasolio_self": 2.179,
       "gasolio_servito": null,
@@ -5621,19 +5621,19 @@
       "gpl_servito": 0.859,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "29/11/2026 22:01:10",
+      "aggiornato": "01/12/2026 08:20:50",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.899,
+          "prezzo": 1.879,
           "isSelf": true,
-          "dtComu": "29/11/2026 22:01:10"
+          "dtComu": "01/12/2026 08:20:50"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "28/11/2026 09:40:45"
+          "dtComu": "01/12/2026 22:01:32"
         },
         {
           "carburante": "GPL",
@@ -5645,13 +5645,13 @@
           "carburante": "DieselMax",
           "prezzo": 2.249,
           "isSelf": true,
-          "dtComu": "28/11/2026 09:40:45"
+          "dtComu": "01/12/2026 22:01:32"
         },
         {
           "carburante": "HVOlution",
           "prezzo": 2.159,
           "isSelf": true,
-          "dtComu": "28/11/2026 09:40:45"
+          "dtComu": "01/12/2026 22:01:32"
         }
       ]
     },
@@ -5664,27 +5664,27 @@
       "comune": "PETTENASCO",
       "lat": 45.816538251193236,
       "lng": 8.408403037434368,
-      "benzina_self": 1.879,
+      "benzina_self": 1.869,
       "benzina_servito": null,
-      "gasolio_self": 2.159,
+      "gasolio_self": 2.149,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "01/12/2026 01:40:20",
+      "aggiornato": "02/12/2026 01:38:22",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.879,
+          "prezzo": 1.869,
           "isSelf": true,
-          "dtComu": "01/12/2026 01:40:20"
+          "dtComu": "02/12/2026 01:38:22"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.159,
+          "prezzo": 2.149,
           "isSelf": true,
-          "dtComu": "01/12/2026 01:40:20"
+          "dtComu": "02/12/2026 01:38:22"
         }
       ]
     },
@@ -5742,45 +5742,45 @@
       "comune": "PRATO SESIA",
       "lat": 45.656855225748025,
       "lng": 8.361800014972687,
-      "benzina_self": 1.896,
-      "benzina_servito": 1.896,
-      "gasolio_self": 2.186,
-      "gasolio_servito": 2.186,
+      "benzina_self": 1.899,
+      "benzina_servito": 1.899,
+      "gasolio_self": 2.195,
+      "gasolio_servito": 2.195,
       "gpl_self": null,
       "gpl_servito": 0.859,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 18:44:18",
+      "aggiornato": "01/12/2026 17:26:38",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.896,
+          "prezzo": 1.899,
           "isSelf": false,
-          "dtComu": "30/11/2026 18:44:18"
+          "dtComu": "01/12/2026 17:26:38"
         },
         {
           "carburante": "Benzina",
-          "prezzo": 1.896,
+          "prezzo": 1.899,
           "isSelf": true,
-          "dtComu": "30/11/2026 18:44:18"
+          "dtComu": "01/12/2026 17:26:38"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.186,
+          "prezzo": 2.195,
           "isSelf": false,
-          "dtComu": "30/11/2026 18:44:18"
+          "dtComu": "01/12/2026 17:26:38"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.186,
+          "prezzo": 2.195,
           "isSelf": true,
-          "dtComu": "30/11/2026 18:44:18"
+          "dtComu": "01/12/2026 17:26:38"
         },
         {
           "carburante": "GPL",
           "prezzo": 0.859,
           "isSelf": false,
-          "dtComu": "30/11/2026 18:44:18"
+          "dtComu": "01/12/2026 17:26:38"
         }
       ]
     },
@@ -5872,13 +5872,13 @@
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 12:29:30",
+      "aggiornato": "01/12/2026 14:21:17",
       "prezziDettaglio": [
         {
           "carburante": "GNL",
-          "prezzo": 2.257,
+          "prezzo": 2.196,
           "isSelf": false,
-          "dtComu": "30/11/2026 12:29:30"
+          "dtComu": "01/12/2026 14:21:17"
         }
       ]
     },
@@ -5899,43 +5899,43 @@
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "25/11/2026 11:07:17",
+      "aggiornato": "01/12/2026 10:42:49",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 1.949,
           "isSelf": false,
-          "dtComu": "25/11/2026 11:07:17"
+          "dtComu": "01/12/2026 10:42:49"
         },
         {
           "carburante": "Benzina",
           "prezzo": 1.949,
           "isSelf": true,
-          "dtComu": "25/11/2026 11:07:17"
+          "dtComu": "01/12/2026 10:42:49"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.259,
           "isSelf": false,
-          "dtComu": "25/11/2026 11:07:17"
+          "dtComu": "01/12/2026 10:42:50"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.259,
           "isSelf": true,
-          "dtComu": "25/11/2026 11:07:17"
+          "dtComu": "01/12/2026 10:42:49"
         },
         {
           "carburante": "Gasolio speciale",
           "prezzo": 2.299,
           "isSelf": false,
-          "dtComu": "25/11/2026 11:07:17"
+          "dtComu": "01/12/2026 10:42:49"
         },
         {
           "carburante": "Gasolio speciale",
           "prezzo": 2.299,
           "isSelf": true,
-          "dtComu": "25/11/2026 11:07:17"
+          "dtComu": "01/12/2026 10:42:49"
         }
       ]
     },
@@ -5950,25 +5950,25 @@
       "lng": 8.403135626983612,
       "benzina_self": 1.849,
       "benzina_servito": null,
-      "gasolio_self": 2.159,
+      "gasolio_self": 2.149,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "01/12/2026 01:40:19",
+      "aggiornato": "02/12/2026 01:38:22",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 1.849,
           "isSelf": true,
-          "dtComu": "01/12/2026 01:40:19"
+          "dtComu": "02/12/2026 01:38:22"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.159,
+          "prezzo": 2.149,
           "isSelf": true,
-          "dtComu": "01/12/2026 01:40:19"
+          "dtComu": "02/12/2026 01:38:22"
         }
       ]
     },
@@ -5981,27 +5981,27 @@
       "comune": "ROMENTINO",
       "lat": 45.4688768,
       "lng": 9.2012544,
-      "benzina_self": 1.919,
+      "benzina_self": 1.899,
       "benzina_servito": null,
-      "gasolio_self": 2.199,
+      "gasolio_self": 2.179,
       "gasolio_servito": null,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "26/11/2026 07:47:22",
+      "aggiornato": "01/12/2026 08:12:32",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.919,
+          "prezzo": 1.899,
           "isSelf": true,
-          "dtComu": "26/11/2026 07:47:22"
+          "dtComu": "01/12/2026 08:12:32"
         },
         {
           "carburante": "Gasolio",
-          "prezzo": 2.199,
+          "prezzo": 2.179,
           "isSelf": true,
-          "dtComu": "26/11/2026 07:47:22"
+          "dtComu": "01/12/2026 08:12:32"
         }
       ]
     },
@@ -6091,31 +6091,31 @@
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "01/12/2026 05:11:26",
+      "aggiornato": "02/12/2026 04:54:28",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 2.109,
           "isSelf": false,
-          "dtComu": "01/12/2026 05:11:26"
+          "dtComu": "02/12/2026 04:54:28"
         },
         {
           "carburante": "Benzina",
           "prezzo": 1.899,
           "isSelf": true,
-          "dtComu": "01/12/2026 05:11:26"
+          "dtComu": "02/12/2026 04:54:28"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.399,
           "isSelf": false,
-          "dtComu": "01/12/2026 05:11:26"
+          "dtComu": "02/12/2026 04:54:28"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.189,
           "isSelf": true,
-          "dtComu": "01/12/2026 05:11:26"
+          "dtComu": "02/12/2026 04:54:28"
         }
       ]
     },
@@ -6202,31 +6202,31 @@
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "29/11/2026 17:00:07",
+      "aggiornato": "01/12/2026 10:30:29",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 2.399,
           "isSelf": false,
-          "dtComu": "29/11/2026 17:00:07"
+          "dtComu": "01/12/2026 10:30:29"
         },
         {
           "carburante": "Benzina",
           "prezzo": 1.919,
           "isSelf": true,
-          "dtComu": "30/11/2026 17:52:20"
+          "dtComu": "01/12/2026 10:30:29"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.599,
           "isSelf": false,
-          "dtComu": "29/11/2026 17:00:07"
+          "dtComu": "01/12/2026 10:30:29"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.189,
           "isSelf": true,
-          "dtComu": "30/11/2026 17:52:20"
+          "dtComu": "01/12/2026 10:30:29"
         }
       ]
     },
@@ -6310,25 +6310,25 @@
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "01/12/2026 06:12:57",
+      "aggiornato": "02/12/2026 06:12:46",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 1.879,
           "isSelf": true,
-          "dtComu": "01/12/2026 06:12:57"
+          "dtComu": "02/12/2026 06:12:46"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.189,
           "isSelf": true,
-          "dtComu": "01/12/2026 06:12:57"
+          "dtComu": "02/12/2026 06:12:46"
         },
         {
           "carburante": "Supreme Diesel",
           "prezzo": 2.389,
           "isSelf": true,
-          "dtComu": "01/12/2026 06:12:57"
+          "dtComu": "02/12/2026 06:12:46"
         }
       ]
     },
@@ -6349,31 +6349,31 @@
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "29/11/2026 12:35:08",
+      "aggiornato": "01/12/2026 15:17:11",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 1.879,
           "isSelf": true,
-          "dtComu": "29/11/2026 12:35:08"
+          "dtComu": "01/12/2026 15:17:11"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.169,
           "isSelf": true,
-          "dtComu": "29/11/2026 12:35:08"
+          "dtComu": "01/12/2026 15:17:11"
         },
         {
           "carburante": "Benzina WR 100",
           "prezzo": 2.029,
           "isSelf": true,
-          "dtComu": "29/11/2026 12:35:08"
+          "dtComu": "01/12/2026 15:17:11"
         },
         {
           "carburante": "HVO",
           "prezzo": 2.139,
           "isSelf": true,
-          "dtComu": "29/11/2026 12:35:08"
+          "dtComu": "01/12/2026 15:17:11"
         }
       ]
     },
@@ -6487,7 +6487,7 @@
       "comune": "TRECATE",
       "lat": 45.431199000123,
       "lng": 8.739827000123,
-      "benzina_self": 1.879,
+      "benzina_self": 1.869,
       "benzina_servito": 2.399,
       "gasolio_self": 2.188,
       "gasolio_servito": 2.599,
@@ -6505,9 +6505,9 @@
         },
         {
           "carburante": "Benzina",
-          "prezzo": 1.879,
+          "prezzo": 1.869,
           "isSelf": true,
-          "dtComu": "26/11/2026 09:10:25"
+          "dtComu": "01/12/2026 08:17:29"
         },
         {
           "carburante": "Gasolio",
@@ -6720,39 +6720,39 @@
       "comune": "TRECATE",
       "lat": 45.43319220693398,
       "lng": 8.717942426155673,
-      "benzina_self": 1.909,
-      "benzina_servito": 2.109,
+      "benzina_self": 1.889,
+      "benzina_servito": 2.089,
       "gasolio_self": 2.189,
       "gasolio_servito": 2.389,
       "gpl_self": null,
       "gpl_servito": null,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "23/11/2026 14:34:22",
+      "aggiornato": "01/12/2026 15:00:12",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 2.109,
+          "prezzo": 2.089,
           "isSelf": false,
-          "dtComu": "23/11/2026 14:34:22"
+          "dtComu": "01/12/2026 15:00:12"
         },
         {
           "carburante": "Benzina",
-          "prezzo": 1.909,
+          "prezzo": 1.889,
           "isSelf": true,
-          "dtComu": "23/11/2026 14:34:22"
+          "dtComu": "01/12/2026 15:00:12"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.389,
           "isSelf": false,
-          "dtComu": "23/11/2026 14:34:23"
+          "dtComu": "01/12/2026 15:00:12"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.189,
           "isSelf": true,
-          "dtComu": "23/11/2026 14:34:23"
+          "dtComu": "01/12/2026 15:00:12"
         }
       ]
     },
@@ -6845,7 +6845,7 @@
       "comune": "VESPOLATE",
       "lat": 45.36043600532839,
       "lng": 8.667282164096832,
-      "benzina_self": 1.939,
+      "benzina_self": 1.889,
       "benzina_servito": null,
       "gasolio_self": 2.189,
       "gasolio_servito": null,
@@ -6853,13 +6853,13 @@
       "gpl_servito": 0.829,
       "metano_self": null,
       "metano_servito": 2.399,
-      "aggiornato": "30/11/2026 09:19:39",
+      "aggiornato": "01/12/2026 12:32:10",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
-          "prezzo": 1.939,
+          "prezzo": 1.889,
           "isSelf": true,
-          "dtComu": "30/11/2026 09:19:39"
+          "dtComu": "01/12/2026 12:32:10"
         },
         {
           "carburante": "Gasolio",
@@ -6898,61 +6898,61 @@
       "gpl_servito": 0.859,
       "metano_self": null,
       "metano_servito": null,
-      "aggiornato": "30/11/2026 17:00:54",
+      "aggiornato": "01/12/2026 17:30:38",
       "prezziDettaglio": [
         {
           "carburante": "Benzina",
           "prezzo": 1.999,
           "isSelf": false,
-          "dtComu": "30/11/2026 17:00:54"
+          "dtComu": "01/12/2026 17:30:38"
         },
         {
           "carburante": "Benzina",
           "prezzo": 1.849,
           "isSelf": true,
-          "dtComu": "30/11/2026 17:00:54"
+          "dtComu": "01/12/2026 17:30:38"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.289,
           "isSelf": false,
-          "dtComu": "30/11/2026 17:00:54"
+          "dtComu": "01/12/2026 17:30:38"
         },
         {
           "carburante": "Gasolio",
           "prezzo": 2.139,
           "isSelf": true,
-          "dtComu": "30/11/2026 17:00:54"
+          "dtComu": "01/12/2026 17:30:38"
         },
         {
           "carburante": "GPL",
           "prezzo": 0.859,
           "isSelf": false,
-          "dtComu": "30/11/2026 17:00:54"
+          "dtComu": "01/12/2026 17:30:38"
         },
         {
           "carburante": "L-GNC",
           "prezzo": 1.899,
           "isSelf": false,
-          "dtComu": "30/11/2026 17:00:54"
+          "dtComu": "01/12/2026 17:30:38"
         },
         {
           "carburante": "GNL",
           "prezzo": 2.199,
           "isSelf": false,
-          "dtComu": "30/11/2026 17:00:54"
+          "dtComu": "01/12/2026 17:30:38"
         },
         {
           "carburante": "HVO",
           "prezzo": 2.349,
           "isSelf": false,
-          "dtComu": "30/11/2026 17:00:54"
+          "dtComu": "01/12/2026 17:30:38"
         },
         {
           "carburante": "HVO",
           "prezzo": 2.199,
           "isSelf": true,
-          "dtComu": "30/11/2026 17:00:54"
+          "dtComu": "01/12/2026 17:30:38"
         }
       ]
     }
